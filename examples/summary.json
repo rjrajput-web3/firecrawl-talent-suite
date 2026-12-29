@@ -1,0 +1,249 @@
+{
+  "leads": [
+    {
+      "business": "FitPro Gym",
+      "url": "https://fitpro.example.in",
+      "emails": [
+        "join@fitpro.in"
+      ],
+      "phones": [
+        "+91 98111 22233"
+      ],
+      "socials": {
+        "Instagram": "https://instagram.com/fitpro",
+        "YouTube": "https://youtube.com/@fitpro"
+      },
+      "rating": {
+        "rating": 4.9,
+        "review_count": 860
+      },
+      "weaknesses": [
+        {
+          "issue": "Thin page content",
+          "why_it_matters": "Very little text — weak for search and trust."
+        }
+      ],
+      "lead_score": 80,
+      "pitch_angle": "Thin page content"
+    },
+    {
+      "business": "Bright Dental Clinic",
+      "url": "https://brightdental.example.in",
+      "emails": [
+        "care@brightdental.in"
+      ],
+      "phones": [
+        "+91 98765 43210"
+      ],
+      "socials": {
+        "Instagram": "https://instagram.com/brightdental"
+      },
+      "rating": {
+        "rating": 4.8,
+        "review_count": 1240
+      },
+      "weaknesses": [
+        {
+          "issue": "Thin page content",
+          "why_it_matters": "Very little text — weak for search and trust."
+        }
+      ],
+      "lead_score": 77,
+      "pitch_angle": "Thin page content"
+    },
+    {
+      "business": "SpiceBox Kitchen",
+      "url": "https://spicebox.example.in",
+      "emails": [
+        "hello@spicebox.in"
+      ],
+      "phones": [],
+      "socials": {
+        "Facebook": "https://facebook.com/spicebox"
+      },
+      "rating": {
+        "rating": 4.6,
+        "review_count": 3510
+      },
+      "weaknesses": [
+        {
+          "issue": "Thin page content",
+          "why_it_matters": "Very little text — weak for search and trust."
+        }
+      ],
+      "lead_score": 67,
+      "pitch_angle": "Thin page content"
+    },
+    {
+      "business": "City Plumbers",
+      "url": "http://cityplumbers.example.in",
+      "emails": [],
+      "phones": [],
+      "socials": {},
+      "rating": {
+        "rating": 3.6,
+        "review_count": 87
+      },
+      "weaknesses": [
+        {
+          "issue": "No HTTPS",
+          "why_it_matters": "Trust and SEO suffer; browsers warn visitors."
+        },
+        {
+          "issue": "No public business email",
+          "why_it_matters": "Clients cannot reach them easily — lead opportunity."
+        },
+        {
+          "issue": "No contact section found",
+          "why_it_matters": "Visitors may leave without enquiring."
+        },
+        {
+          "issue": "Weak call-to-action",
+          "why_it_matters": "No clear next step for a ready buyer."
+        },
+        {
+          "issue": "Low visible rating",
+          "why_it_matters": "Rating 3.6/5 needs attention."
+        },
+        {
+          "issue": "No social links",
+          "why_it_matters": "No Instagram/Facebook/LinkedIn presence linked."
+        },
+        {
+          "issue": "Thin page content",
+          "why_it_matters": "Very little text — weak for search and trust."
+        },
+        {
+          "issue": "No FAQ",
+          "why_it_matters": "Common buyer questions unanswered."
+        }
+      ],
+      "lead_score": 65,
+      "pitch_angle": "No HTTPS"
+    }
+  ],
+  "prices": [
+    {
+      "business": "SpiceBox Kitchen",
+      "url": "https://spicebox.example.in",
+      "lowest_price": {
+        "currency": "₹",
+        "amount": 249.0
+      },
+      "all_prices": [
+        {
+          "currency": "₹",
+          "amount": 249.0
+        },
+        {
+          "currency": "₹",
+          "amount": 899.0
+        }
+      ],
+      "gap_vs_cheapest_pct": 0.0
+    },
+    {
+      "business": "City Plumbers",
+      "url": "http://cityplumbers.example.in",
+      "lowest_price": {
+        "currency": "₹",
+        "amount": 499.0
+      },
+      "all_prices": [
+        {
+          "currency": "₹",
+          "amount": 499.0
+        }
+      ],
+      "gap_vs_cheapest_pct": 100.4
+    },
+    {
+      "business": "Bright Dental Clinic",
+      "url": "https://brightdental.example.in",
+      "lowest_price": {
+        "currency": "₹",
+        "amount": 999.0
+      },
+      "all_prices": [
+        {
+          "currency": "₹",
+          "amount": 24999.0
+        },
+        {
+          "currency": "₹",
+          "amount": 999.0
+        }
+      ],
+      "gap_vs_cheapest_pct": 301.2
+    },
+    {
+      "business": "FitPro Gym",
+      "url": "https://fitpro.example.in",
+      "lowest_price": {
+        "currency": "₹",
+        "amount": 1499.0
+      },
+      "all_prices": [
+        {
+          "currency": "₹",
+          "amount": 1499.0
+        },
+        {
+          "currency": "₹",
+          "amount": 9999.0
+        }
+      ],
+      "gap_vs_cheapest_pct": 502.0
+    }
+  ],
+  "reviews": [
+    {
+      "business": "Bright Dental Clinic",
+      "url": "https://brightdental.example.in",
+      "rating": 4.8,
+      "review_count": 1240,
+      "sentiment": {
+        "positive_hits": 4,
+        "negative_hits": 0,
+        "score": 1.0
+      },
+      "verdict": "Strong proof"
+    },
+    {
+      "business": "City Plumbers",
+      "url": "http://cityplumbers.example.in",
+      "rating": 3.6,
+      "review_count": 87,
+      "sentiment": {
+        "positive_hits": 0,
+        "negative_hits": 3,
+        "score": 0.0
+      },
+      "verdict": "Weak proof — fix first"
+    },
+    {
+      "business": "SpiceBox Kitchen",
+      "url": "https://spicebox.example.in",
+      "rating": 4.6,
+      "review_count": 3510,
+      "sentiment": {
+        "positive_hits": 2,
+        "negative_hits": 0,
+        "score": 1.0
+      },
+      "verdict": "Strong proof"
+    },
+    {
+      "business": "FitPro Gym",
+      "url": "https://fitpro.example.in",
+      "rating": 4.9,
+      "review_count": 860,
+      "sentiment": {
+        "positive_hits": 3,
+        "negative_hits": 0,
+        "score": 1.0
+      },
+      "verdict": "Strong proof"
+    }
+  ]
+}

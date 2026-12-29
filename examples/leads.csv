@@ -1,0 +1,5 @@
+business,url,emails,phones,rating,reviews,lead_score,pitch_angle,weaknesses
+FitPro Gym,https://fitpro.example.in,join@fitpro.in,+91 98111 22233,4.9,860,80,Thin page content,Thin page content
+Bright Dental Clinic,https://brightdental.example.in,care@brightdental.in,+91 98765 43210,4.8,1240,77,Thin page content,Thin page content
+SpiceBox Kitchen,https://spicebox.example.in,hello@spicebox.in,,4.6,3510,67,Thin page content,Thin page content
+City Plumbers,http://cityplumbers.example.in,,,3.6,87,65,No HTTPS,No HTTPS; No public business email; No contact section found; Weak call-to-action; Low visible rating; No social links; Thin page content; No FAQ
